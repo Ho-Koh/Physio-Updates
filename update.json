@@ -1,10 +1,18 @@
 {
- "versionCode": 12,
- "versionName": "1.11",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.11/Physio_1.11.apk",
- "sha256": "4a3085830a8fbcb06222fefacc9e6426833e9115c27a3539aecd7ddc81be507c",
+ "versionCode": 14,
+ "versionName": "1.13",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.13/Physio_1.13.apk",
+ "sha256": "2bc9ad5fa3252a88b137610e3dcae109b9b3473b97d40734db1eff893c4f10e2",
  "size": 18024959,
  "changes": [
+  {
+   "versionCode": 14,
+   "versionName": "1.13",
+   "date": "2026-12-10",
+   "items": [
+    "Rechnung: In der Fußzeile stoßen Angaben wie IBAN und IK-Nummer nicht mehr aneinander."
+   ]
+  },
   {
    "versionCode": 13,
    "versionName": "1.12",
@@ -113,9 +121,9 @@
   }
  ],
  "pc": {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.12/Physio_1.12.pyz",
-  "sha256": "a39d2ffb43c3db6a74468022d9e49ddef755aae3739b35b27f62efd0c6fe9a3a"
+  "versionCode": 14,
+  "versionName": "1.13",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.13/Physio_1.13.pyz",
+  "sha256": "35ec2c016a78f623f86eac1a950f097ca587e547bda08331534e9d503553bb24"
  }
 }
