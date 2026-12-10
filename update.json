@@ -6,6 +6,15 @@
  "size": 18024959,
  "changes": [
   {
+   "versionCode": 13,
+   "versionName": "1.12",
+   "date": "2026-12-10",
+   "nur": "pc",
+   "items": [
+    "Nur PC-Version: Auf kleinen Bildschirmen ist „Speichern“ in der Anamnese-Leiste wieder ganz sichtbar."
+   ]
+  },
+  {
    "versionCode": 12,
    "versionName": "1.11",
    "date": "2026-12-10",
@@ -104,9 +113,9 @@
   }
  ],
  "pc": {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.11/Physio_1.11.pyz",
-  "sha256": "cf978544cbce1558fd7b1d17ce47e98e14a7ef27b83156f5b7d8d258f27ee87e"
+  "versionCode": 13,
+  "versionName": "1.12",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.12/Physio_1.12.pyz",
+  "sha256": "a39d2ffb43c3db6a74468022d9e49ddef755aae3739b35b27f62efd0c6fe9a3a"
  }
 }
