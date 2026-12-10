@@ -6,6 +6,16 @@
  "size": 18024959,
  "changes": [
   {
+   "versionCode": 9,
+   "versionName": "1.8",
+   "date": "2026-12-10",
+   "nur": "pc",
+   "items": [
+    "Nur PC-Version: eigenes Programmfenster ohne Firefox, braucht weniger Arbeitsspeicher.",
+    "Nur PC-Version: Zoomen mit zwei Fingern auf dem Touchpad und mit den Knöpfen ➖ ➕."
+   ]
+  },
+  {
    "versionCode": 8,
    "versionName": "1.7",
    "date": "2026-12-10",
@@ -67,9 +77,9 @@
   }
  ],
  "pc": {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.7/Physio_1.7.pyz",
-  "sha256": "4dd8ccb3ce0c893f4ff84e1223c8563603e4fc9daaaae71c4c8434e7b2627b51"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.8/Physio_1.8.pyz",
+  "sha256": "4cc7b0d2084e30e3f39688d7f0b274fca07e8004c36a44db225024655823e968"
  }
 }
