@@ -1,10 +1,19 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.6/Physio_1.6.apk",
- "sha256": "7b67b791bab572eea1cb5accefd3de42afe7ad90105b3858fe5a0936d1e156cc",
- "size": 17824255,
+ "versionCode": 8,
+ "versionName": "1.7",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.7/Physio_1.7.apk",
+ "sha256": "f96316579b3f4a2431388c2d920b47d144bb2a46da9ac654026f1f911201d15b",
+ "size": 18024959,
  "changes": [
+  {
+   "versionCode": 8,
+   "versionName": "1.7",
+   "date": "2026-12-10",
+   "items": [
+    "Körperkarte: bei Patientinnen („weiblich“) jetzt weibliche Organe: Gebärmutter, Eierstöcke, Eileiter, Scheide, Harnblase, Harnröhre und Brustdrüsen (teils schematisch).",
+    "Der Enddarm ist jetzt als „Sigma und Rektum“ benannt und über die Suche zu finden."
+   ]
+  },
   {
    "versionCode": 7,
    "versionName": "1.6",
