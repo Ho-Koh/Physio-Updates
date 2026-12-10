@@ -6,6 +6,15 @@
  "size": 18024959,
  "changes": [
   {
+   "versionCode": 10,
+   "versionName": "1.9",
+   "date": "2026-12-10",
+   "nur": "pc",
+   "items": [
+    "Nur PC-Version: Zoomen mit zwei Fingern nach oben und unten, deutlich kräftiger als bisher."
+   ]
+  },
+  {
    "versionCode": 9,
    "versionName": "1.8",
    "date": "2026-12-10",
@@ -77,9 +86,9 @@
   }
  ],
  "pc": {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.8/Physio_1.8.pyz",
-  "sha256": "4cc7b0d2084e30e3f39688d7f0b274fca07e8004c36a44db225024655823e968"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.9/Physio_1.9.pyz",
+  "sha256": "33d79ae9c9457a62b355478b9dc6a9eb66ead1f2d0adb9dc6fcc0e44831736b9"
  }
 }
