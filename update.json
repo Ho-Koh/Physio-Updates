@@ -1,10 +1,21 @@
 {
- "versionCode": 14,
- "versionName": "1.13",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.13/Physio_1.13.apk",
- "sha256": "2bc9ad5fa3252a88b137610e3dcae109b9b3473b97d40734db1eff893c4f10e2",
- "size": 18024959,
+ "versionCode": 15,
+ "versionName": "1.14",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.14/Physio_1.14.apk",
+ "sha256": "8bb879fe5f85719f0627fe7a988e62ba53125aca0db63f8593604aa2c09bc7cc",
+ "size": 18029192,
  "changes": [
+  {
+   "versionCode": 15,
+   "versionName": "1.14",
+   "date": "2026-12-10",
+   "items": [
+    "Neu: Hell/Dunkel-Schalter auf der Körperkarte und in der Verwaltung. In „Hell“ sind die Bedienfelder der Körperkarte dunkel.",
+    "Rechnungsliste: Sortieren über die Spaltenüberschriften, auch nach mehreren Spalten nacheinander.",
+    "Rechnungsliste: Eigene Spalte „Bereich“ (Physio oder HP).",
+    "„doch offen“ heißt jetzt „Zahlung zurücknehmen“ und fragt vorher nach."
+   ]
+  },
   {
    "versionCode": 14,
    "versionName": "1.13",
@@ -121,9 +132,9 @@
   }
  ],
  "pc": {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.13/Physio_1.13.pyz",
-  "sha256": "35ec2c016a78f623f86eac1a950f097ca587e547bda08331534e9d503553bb24"
+  "versionCode": 15,
+  "versionName": "1.14",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.14/Physio_1.14.pyz",
+  "sha256": "07937b053ebbd6d9b958b6731f9895dfb35f88672fad59b2f4e9000d8b63548f"
  }
 }
