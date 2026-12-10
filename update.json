@@ -1,10 +1,20 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.5/Physio_1.5.apk",
- "sha256": "ac12d37af748b8980ee76ce4531875d9d5dbe758d9ffc46a1450096b573dc5c0",
- "size": 16951663,
+ "versionCode": 7,
+ "versionName": "1.6",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.6/Physio_1.6.apk",
+ "sha256": "7b67b791bab572eea1cb5accefd3de42afe7ad90105b3858fe5a0936d1e156cc",
+ "size": 17824255,
  "changes": [
+  {
+   "versionCode": 7,
+   "versionName": "1.6",
+   "date": "2026-12-10",
+   "items": [
+    "Körperkarte: neue Ebene „Organe“, nach Systemen eingefärbt (Atlas mit männlichem Körper; bei Patientinnen werden die männlichen Organe ausgeblendet).",
+    "Leistungen, Termine und Rechnungen getrennt nach Physiotherapie und Heilpraktiker.",
+    "Neu: Rezepte erfassen (Kasse und privat) mit Abgleich von Terminen und Rechnungen, Zuzahlung und Hinweisen zu Fristen."
+   ]
+  },
   {
    "versionCode": 6,
    "versionName": "1.5",
