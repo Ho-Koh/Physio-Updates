@@ -65,5 +65,11 @@
     "Gemeinsame Patientenliste; Geburtsdatum zum Eintippen."
    ]
   }
- ]
+ ],
+ "pc": {
+  "versionCode": 8,
+  "versionName": "1.7",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.7/Physio_1.7.pyz",
+  "sha256": "4dd8ccb3ce0c893f4ff84e1223c8563603e4fc9daaaae71c4c8434e7b2627b51"
+ }
 }
