@@ -1,10 +1,19 @@
 {
- "versionCode": 15,
- "versionName": "1.14",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.14/Physio_1.14.apk",
- "sha256": "8bb879fe5f85719f0627fe7a988e62ba53125aca0db63f8593604aa2c09bc7cc",
+ "versionCode": 16,
+ "versionName": "1.15",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.15/Physio_1.15.apk",
+ "sha256": "065b15d088085f5d239139c5675ff335091232a5f6965dc8c300b570bd3b38e4",
  "size": 18029192,
  "changes": [
+  {
+   "versionCode": 16,
+   "versionName": "1.15",
+   "date": "2026-12-10",
+   "items": [
+    "Sortierschalter jetzt deutlich sichtbar in jeder Spaltenüberschrift (⇅).",
+    "Sortieren auch in den Listen „Patienten“ und „Rezepte“."
+   ]
+  },
   {
    "versionCode": 15,
    "versionName": "1.14",
@@ -132,9 +141,9 @@
   }
  ],
  "pc": {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.14/Physio_1.14.pyz",
-  "sha256": "07937b053ebbd6d9b958b6731f9895dfb35f88672fad59b2f4e9000d8b63548f"
+  "versionCode": 16,
+  "versionName": "1.15",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.15/Physio_1.15.pyz",
+  "sha256": "b044372741bb0f476d89eb67953ecaf9c10cb99c87830a7dad959fb5000fe38d"
  }
 }
