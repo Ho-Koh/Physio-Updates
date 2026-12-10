@@ -1,0 +1,50 @@
+{
+ "versionCode": 6,
+ "versionName": "1.5",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.5/Physio_1.5.apk",
+ "sha256": "ac12d37af748b8980ee76ce4531875d9d5dbe758d9ffc46a1450096b573dc5c0",
+ "size": 16951663,
+ "changes": [
+  {
+   "versionCode": 6,
+   "versionName": "1.5",
+   "date": "2026-12-10",
+   "items": [
+    "Die App prüft beim Start auf GitHub, ob es eine neue Version gibt, und zeigt die Änderungen an.",
+    "Update per Knopf „Jetzt aktualisieren“; auch unter Einstellungen → App-Update."
+   ]
+  },
+  {
+   "versionCode": 5,
+   "versionName": "1.4",
+   "date": "2026-12-10",
+   "items": [
+    "Patient wird aus einer Auswahlliste oben auf der Körperkarte gewählt."
+   ]
+  },
+  {
+   "versionCode": 4,
+   "versionName": "1.3",
+   "date": "2026-12-10",
+   "items": [
+    "Versionsnummer gut sichtbar."
+   ]
+  },
+  {
+   "versionCode": 3,
+   "versionName": "1.2",
+   "date": "2026-12-10",
+   "items": [
+    "Praxislogo und Praxiskopf mit Telefonnummer."
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "1.1",
+   "date": "2026-12-10",
+   "items": [
+    "Gemeinsame Patientenliste; Geburtsdatum zum Eintippen."
+   ]
+  }
+ ]
+}
