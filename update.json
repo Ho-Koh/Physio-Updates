@@ -1,10 +1,28 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.7/Physio_1.7.apk",
- "sha256": "f96316579b3f4a2431388c2d920b47d144bb2a46da9ac654026f1f911201d15b",
+ "versionCode": 12,
+ "versionName": "1.11",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.11/Physio_1.11.apk",
+ "sha256": "4a3085830a8fbcb06222fefacc9e6426833e9115c27a3539aecd7ddc81be507c",
  "size": 18024959,
  "changes": [
+  {
+   "versionCode": 12,
+   "versionName": "1.11",
+   "date": "2026-12-10",
+   "items": [
+    "Neuer Knopf „➕ Neuer Patient“ auf der Körperkarte, in der Patientenkarte und in der Auswahlliste.",
+    "PC-Version: Touchpad: zwei Finger schieben verschiebt das Bild, zwei Finger spreizen zoomt."
+   ]
+  },
+  {
+   "versionCode": 11,
+   "versionName": "1.10",
+   "date": "2026-12-10",
+   "nur": "pc",
+   "items": [
+    "Nur PC-Version: Touchpad: zwei Finger schieben verschiebt das Bild, zwei Finger spreizen zoomt. Das Mausrad zoomt."
+   ]
+  },
   {
    "versionCode": 10,
    "versionName": "1.9",
@@ -86,9 +104,9 @@
   }
  ],
  "pc": {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.9/Physio_1.9.pyz",
-  "sha256": "33d79ae9c9457a62b355478b9dc6a9eb66ead1f2d0adb9dc6fcc0e44831736b9"
+  "versionCode": 12,
+  "versionName": "1.11",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.11/Physio_1.11.pyz",
+  "sha256": "cf978544cbce1558fd7b1d17ce47e98e14a7ef27b83156f5b7d8d258f27ee87e"
  }
 }
