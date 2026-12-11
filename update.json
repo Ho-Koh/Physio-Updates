@@ -1,10 +1,21 @@
 {
- "versionCode": 16,
- "versionName": "1.15",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.15/Physio_1.15.apk",
- "sha256": "065b15d088085f5d239139c5675ff335091232a5f6965dc8c300b570bd3b38e4",
- "size": 18029192,
+ "versionCode": 17,
+ "versionName": "1.16",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.16/Physio_1.16.apk",
+ "sha256": "adec4079ba76f207c07334101b598ea4b20fbbd0f6b0d17aeead5e1b58305cee",
+ "size": 18045718,
  "changes": [
+  {
+   "versionCode": 17,
+   "versionName": "1.16",
+   "date": "2026-12-11",
+   "items": [
+    "Neu unter „Einstellungen“ → „Datensicherung“: Knopf „Auf Stick sichern“. Die Sicherung geht direkt auf den USB-Stick und wird zur Kontrolle zurückgelesen.",
+    "Die Sicherung auf dem Stick ist mit einem Passwort geschützt.",
+    "Nur PC: „Stick einrichten“ löscht nach Rückfrage alles vom Stick, was keine Physio-Sicherung ist.",
+    "Neu unter „Einstellungen“: „Patienten aus Tabelle übernehmen“ (Excel, ODS, Word, CSV) mit Zuordnung der Spalten."
+   ]
+  },
   {
    "versionCode": 16,
    "versionName": "1.15",
@@ -141,9 +152,9 @@
   }
  ],
  "pc": {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.15/Physio_1.15.pyz",
-  "sha256": "b044372741bb0f476d89eb67953ecaf9c10cb99c87830a7dad959fb5000fe38d"
+  "versionCode": 17,
+  "versionName": "1.16",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.16/Physio_1.16.pyz",
+  "sha256": "fdfb62c9b94ed4827c4d0788fb81e4776de5475781bb8c9dfa014f7735dbe114"
  }
 }
