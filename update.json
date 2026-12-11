@@ -1,10 +1,23 @@
 {
- "versionCode": 17,
- "versionName": "1.16",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.16/Physio_1.16.apk",
- "sha256": "adec4079ba76f207c07334101b598ea4b20fbbd0f6b0d17aeead5e1b58305cee",
- "size": 18045718,
+ "versionCode": 18,
+ "versionName": "1.17",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.17/Physio_1.17.apk",
+ "sha256": "765de70c7fe951c77ded17cda210870606806b8ffff4a9366f2d4d2414f3944c",
+ "size": 18062241,
  "changes": [
+  {
+   "versionCode": 18,
+   "versionName": "1.17",
+   "date": "2026-12-11",
+   "items": [
+    "„Auf Stick sichern“ legt jetzt je Sicherung einen eigenen Ordner mit Datum an (im Ordner „Physio“ auf dem Stick). Ältere Sicherungen bleiben erhalten.",
+    "Auf dem Stick liegen zusätzlich die Daten als Tabellen (ODS, mit demselben Passwort), das Logo und das Briefpapier.",
+    "Neu: Patienten ohne laufende Behandlung ins Archiv nehmen („aktuell keine Behandlung“). Die Suche findet sie weiterhin, die Behandlung lässt sich jederzeit wieder aufnehmen.",
+    "Neu: Bei jedem Patienten der Schalter „Frühere Angaben“. Jede Änderung wird mit Datum festgehalten.",
+    "Löschen von Patienten mit Behandlungseinträgen ist 10 Jahre nach der letzten Behandlung gesperrt; danach nur mit Hinweis „endgültig, nicht wiederherstellbar“.",
+    "Beim Sichern wird angezeigt, wie viele Sicherungen schon auf dem Stick liegen und wie viel Platz frei ist. Wird es knapp, kommt eine Warnung."
+   ]
+  },
   {
    "versionCode": 17,
    "versionName": "1.16",
@@ -152,9 +165,9 @@
   }
  ],
  "pc": {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.16/Physio_1.16.pyz",
-  "sha256": "fdfb62c9b94ed4827c4d0788fb81e4776de5475781bb8c9dfa014f7735dbe114"
+  "versionCode": 18,
+  "versionName": "1.17",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.17/Physio_1.17.pyz",
+  "sha256": "de1304ed76ecb938c1e33160a0f187e3b37e3aa4788e41889409873106374513"
  }
 }
