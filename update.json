@@ -1,10 +1,19 @@
 {
- "versionCode": 20,
- "versionName": "1.19",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.19/Physio_1.19.apk",
- "sha256": "cc0ee2ba80044068374a5a70cb418c90cc7dfe4a99162b02f481ffd02e5cf093",
- "size": 18107521,
+ "versionCode": 21,
+ "versionName": "1.20",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.20/Physio_1.20.apk",
+ "sha256": "ae4480e7a109dfe93eb47c0ce625f14e3375ae4fa2a7186efa2262bae172ae30",
+ "size": 18111686,
  "changes": [
+  {
+   "versionCode": 21,
+   "versionName": "1.20",
+   "date": "2026-12-13",
+   "items": [
+    "Freischaltcode: Die App startet nur mit einem persönlichen Code (Name und Ablaufdatum, ohne Internet geprüft). Unter Einstellungen → Lizenz steht, für wen und bis wann; dort lässt sich ein neuer Code eingeben.",
+    "Ist der Code abgelaufen, bleiben alle Daten erhalten: Ansehen und Sichern geht weiter, nur Ändern ist gesperrt, bis ein neuer Code eingegeben ist."
+   ]
+  },
   {
    "versionCode": 20,
    "versionName": "1.19",
@@ -188,9 +197,9 @@
   }
  ],
  "pc": {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.19/Physio_1.19.pyz",
-  "sha256": "62f1f2a7b6b21434db5a83ce7363793a6653a049b42c5ed1f0bedadbc544de5f"
+  "versionCode": 21,
+  "versionName": "1.20",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.20/Physio_1.20.pyz",
+  "sha256": "659b3e987c0aa068a8243f96eddc0c359a86eeca6648d5105aed7aa571be34de"
  }
 }
