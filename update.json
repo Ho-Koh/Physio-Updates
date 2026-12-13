@@ -1,10 +1,33 @@
 {
- "versionCode": 18,
- "versionName": "1.17",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.17/Physio_1.17.apk",
- "sha256": "765de70c7fe951c77ded17cda210870606806b8ffff4a9366f2d4d2414f3944c",
- "size": 18062241,
+ "versionCode": 20,
+ "versionName": "1.19",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.19/Physio_1.19.apk",
+ "sha256": "cc0ee2ba80044068374a5a70cb418c90cc7dfe4a99162b02f481ffd02e5cf093",
+ "size": 18107521,
  "changes": [
+  {
+   "versionCode": 20,
+   "versionName": "1.19",
+   "date": "2026-12-13",
+   "items": [
+    "Zugangsschutz: Alle Daten in der App werden mit einem Passwort verschlüsselt (mindestens 8 Zeichen mit Groß- und Kleinbuchstaben, Zahl und Sonderzeichen). Die App fragt beim Start danach und sperrt sich nach einstellbarer Zeit (1 bis 60 Minuten, Standard 10) ohne Bedienung selbst.",
+    "Wiederherstellungsschlüssel zum Ausdrucken oder Kopieren in einen Passwortsafe: Damit lässt sich ein vergessenes Passwort ersetzen, ohne Daten zu verlieren.",
+    "Testmodus zum Ausprobieren: 14 erfundene Testpatienten mit Terminen, Rechnungen und Rezepten, ohne Passwort und nur im Arbeitsspeicher (deutlicher Warnhinweis: keine echten Patientendaten, nur erfundene Daten eintragen). Die Termine, Rechnungen und Rezepte der Testdaten werden beim Start immer auf das aktuelle Datum gesetzt. Beim Beenden der App ist alles weg.",
+    "Beim ersten Start nach dem Update werden vorhandene Daten verschlüsselt (mit Gegenprobe); ohne Passwort sind sie danach nicht mehr lesbar.",
+    "Stick-Sicherung und „Alles sichern“ nehmen automatisch das Passwort der App und sind immer verschlüsselt. Passwort ändern, neuen Schlüssel erzeugen und sofort sperren stehen unter Einstellungen.",
+    "Zusätzliche Absicherung: Die Seiten dürfen keine Verbindungen und Bilder von außerhalb mehr laden.",
+    "Android: Zum Teilen oder Ansehen zwischengespeicherte PDFs werden nach einer Stunde gelöscht (vorher nach einem Tag)."
+   ]
+  },
+  {
+   "versionCode": 19,
+   "versionName": "1.18",
+   "date": "2026-12-12",
+   "items": [
+    "Zusätzliche Absicherung: Die Seiten dürfen keine Verbindungen und Bilder von außerhalb mehr laden. Daten können so auch bei einem Programmfehler nicht nach außen gelangen.",
+    "Android: Zum Teilen oder Ansehen zwischengespeicherte PDFs werden nach einer Stunde gelöscht (vorher nach einem Tag)."
+   ]
+  },
   {
    "versionCode": 18,
    "versionName": "1.17",
@@ -165,9 +188,9 @@
   }
  ],
  "pc": {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.17/Physio_1.17.pyz",
-  "sha256": "de1304ed76ecb938c1e33160a0f187e3b37e3aa4788e41889409873106374513"
+  "versionCode": 20,
+  "versionName": "1.19",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.19/Physio_1.19.pyz",
+  "sha256": "62f1f2a7b6b21434db5a83ce7363793a6653a049b42c5ed1f0bedadbc544de5f"
  }
 }
