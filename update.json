@@ -1,10 +1,19 @@
 {
- "versionCode": 21,
- "versionName": "1.20",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.20/Physio_1.20.apk",
- "sha256": "ae4480e7a109dfe93eb47c0ce625f14e3375ae4fa2a7186efa2262bae172ae30",
+ "versionCode": 22,
+ "versionName": "1.21",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.21/Physio_1.21.apk",
+ "sha256": "31265f57a0c19d91724719282ee7407e926519064ebd3aefaf80d9b1a3b92342",
  "size": 18111686,
  "changes": [
+  {
+   "versionCode": 22,
+   "versionName": "1.21",
+   "date": "2026-12-13",
+   "items": [
+    "Freischaltcode kann einen Passwortvorschlag und einen Wiederherstellungsschlüssel mitbringen: Die App richtet sich damit beim ersten Start selbst ein.",
+    "Danach fordert die App dazu auf, ein eigenes Passwort und einen neuen Wiederherstellungsschlüssel festzulegen (Hinweisband oben und Einstellungen → Zugangsschutz), damit nur noch du beides kennst."
+   ]
+  },
   {
    "versionCode": 21,
    "versionName": "1.20",
@@ -197,9 +206,9 @@
   }
  ],
  "pc": {
-  "versionCode": 21,
-  "versionName": "1.20",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.20/Physio_1.20.pyz",
-  "sha256": "659b3e987c0aa068a8243f96eddc0c359a86eeca6648d5105aed7aa571be34de"
+  "versionCode": 22,
+  "versionName": "1.21",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.21/Physio_1.21.pyz",
+  "sha256": "20970dda21aeda17f3cf19843d057d516df81d1d2b2d8178401fc890ae98429f"
  }
 }
