@@ -1,10 +1,19 @@
 {
- "versionCode": 22,
- "versionName": "1.21",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.21/Physio_1.21.apk",
- "sha256": "31265f57a0c19d91724719282ee7407e926519064ebd3aefaf80d9b1a3b92342",
- "size": 18111686,
+ "versionCode": 23,
+ "versionName": "1.22",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.22/Physio_1.22.apk",
+ "sha256": "61294f5d92ef48572c8e2965e2fa5f9d5fd8df027c09dc0222b300e447b078ca",
+ "size": 18115782,
  "changes": [
+  {
+   "versionCode": 23,
+   "versionName": "1.22",
+   "date": "2026-12-23",
+   "items": [
+    "Körperkarte startet jetzt auch auf Geräten ohne 3D-Beschleunigung (WebGL): Patienten, Patientenkarte, Termine und Rechnungen bleiben nutzbar, statt einer halb leeren Seite erscheint ein Hinweis.",
+    "Anmeldeseiten: Der Testmodus mit Musterpatienten ist deutlicher zu sehen."
+   ]
+  },
   {
    "versionCode": 22,
    "versionName": "1.21",
@@ -206,9 +215,9 @@
   }
  ],
  "pc": {
-  "versionCode": 22,
-  "versionName": "1.21",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.21/Physio_1.21.pyz",
-  "sha256": "20970dda21aeda17f3cf19843d057d516df81d1d2b2d8178401fc890ae98429f"
+  "versionCode": 23,
+  "versionName": "1.22",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.22/Physio_1.22.pyz",
+  "sha256": "be7bb07d9047be5460b8d0582acd196163328d65293681c8bdf0d0252d4c72a4"
  }
 }
