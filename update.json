@@ -1,10 +1,23 @@
 {
- "versionCode": 23,
- "versionName": "1.22",
- "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.22/Physio_1.22.apk",
- "sha256": "61294f5d92ef48572c8e2965e2fa5f9d5fd8df027c09dc0222b300e447b078ca",
- "size": 18115782,
+ "versionCode": 24,
+ "versionName": "1.23",
+ "apk": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.23/Physio_1.23.apk",
+ "sha256": "21aa6027a11328b0d719ec4ce5acab50771444bf72d45f9b09118f899ebc4855",
+ "size": 18119949,
  "changes": [
+  {
+   "versionCode": 24,
+   "versionName": "1.23",
+   "date": "2026-12-29",
+   "items": [
+    "Neuer Knopf „🔒 Sperren“ oben in der Körperkarte und in der Verwaltung (alle Reiter): sperrt die App sofort, z. B. beim Weggehen.",
+    "Behoben: Im Testmodus (und bei abgelaufener Lizenz) ließen sich lange Seiten der Verwaltung, z. B. die Einstellungen, nicht scrollen.",
+    "Neu: Prüfung der Rezepte mit Farben in der Liste, im Rezeptfenster und vor jeder Rechnung: rot = fehlt etwas, gelb = ansehen, magenta = läuft, grün = in Ordnung. Antippen einer Meldung springt ins Feld.",
+    "Vor einer Rechnung meldet die App fehlende Angaben. Die Sammelabrechnung lässt unvollständige Fälle aus und nennt sie.",
+    "Rezepte lassen sich auch unvollständig speichern.",
+    "Der Testmodus ist auch über Einstellungen → Zugangsschutz erreichbar. Das farbige Hinweisband zeigt auf schmalen Geräten den ganzen Text."
+   ]
+  },
   {
    "versionCode": 23,
    "versionName": "1.22",
@@ -215,9 +228,9 @@
   }
  ],
  "pc": {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.22/Physio_1.22.pyz",
-  "sha256": "be7bb07d9047be5460b8d0582acd196163328d65293681c8bdf0d0252d4c72a4"
+  "versionCode": 24,
+  "versionName": "1.23",
+  "url": "https://github.com/Ho-Koh/Physio-Updates/releases/download/v1.23/Physio_1.23.pyz",
+  "sha256": "80f2b93fdaaed8d9292d85f24d8e8b4182b2d8b73b527a9eb9896e072ed7e02f"
  }
 }
